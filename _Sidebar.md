@@ -5,12 +5,12 @@
 ## How to run:
 ### Local State:
 
-Windows
+* Windows
 
-Linux
+* Linux
 
 ### Remote State:
 
-Windows
+* Windows
 
-Linux
+* Linux
