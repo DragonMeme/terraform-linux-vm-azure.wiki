@@ -1,3 +1,13 @@
+## Requirements
+* Azure CLI
+* Microsoft Azure Account with the following:
+    * Subscription ID
+    * Tenant ID
+* [Terraform](https://www.terraform.io/downloads.html)
+* git
+
+## Start
+
 Clone this repository using the command:
 ```
 git clone https://github.com/DragonMeme/terraform-linux-vm-azure.git
