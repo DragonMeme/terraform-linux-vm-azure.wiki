@@ -31,4 +31,9 @@ Example:
   nameDNS = "linuxisawesome2019"
 ```
 
-Note that if you are using remote state, you will have to have the backend be named according to the name of the storage group for that particular resource group.
+There are two states that you can choose to follow after creating your `.auto.tfvas` file.
+Local State and Remote State.
+
+Local State: Just delete the `share-state.tf` file and then proceed.
+
+Remote State: You will have to create a resource group with the same name and region as the backend and then proceed.
