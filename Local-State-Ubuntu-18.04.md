@@ -16,12 +16,9 @@ OPTIONAL: Use `terraform output Password` if you have forgotten the password or 
 
 4.) Follow terminal instructions and enter your password.
 
-5.) Congratulations, you have access to your linux virtual machine. To return to terminal from SSH press `Ctrl` + `D` or type in command `logout`.
+5.) Congratulations, you have access to your linux virtual machine terminal through SSH.
 
-6.) You now only have access to the linux terminal for now, to have a desktop, you will have to install remote desktop software support.
-
-7.) Type the following commands on to the linux terminal in order to be able to have a linux desktop: 
-
+6.) Type the following commands on to the linux terminal in order to be able to have a linux desktop to work with through RDP: 
 
   a.) Type in the following commands:
   ```bash
@@ -57,6 +54,8 @@ OPTIONAL: Use `terraform output Password` if you have forgotten the password or 
   ```
 
   d.) Restart xrdp by typing in the command line `sudo /etc/init.d/xrdp restart`
+
+7.) To return to terminal from SSH press `Ctrl` + `D` or type in command `logout`.
 
 8.) Run `Remmina`. It should show a window.
 
