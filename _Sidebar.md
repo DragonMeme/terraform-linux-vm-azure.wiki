@@ -5,7 +5,7 @@
 ## How to run:
 ### Local State Preparation:
 
-* Windows
+* [Windows](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Local-State-Windows)
 
 * Linux
 
