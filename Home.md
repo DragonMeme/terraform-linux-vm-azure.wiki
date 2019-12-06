@@ -4,6 +4,7 @@ Here is a comprehensive guide on how to use terraform and also how the code in t
 Note that deploying a virtual machine costs money.
 
 ## Requirements
+* Azure CLI
 * Microsoft Azure Account with the following:
     * Subscription ID
     * Tenant ID
