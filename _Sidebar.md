@@ -1,13 +1,14 @@
 Before Starting
 
+## How to run:
 ### Local State:
 
-How to run on Windows
+Windows
 
-How to run on Linux
+Linux
 
 ### Remote State:
 
-How to run on Windows
+Windows
 
-How to run on Linux
+Linux
