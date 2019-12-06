@@ -6,4 +6,4 @@
 
 * [Windows](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Windows-10-Launch)
 
-* [Ubuntu 18.04](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Local-State-Ubuntu-18.04)
+* [Ubuntu 18.04](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Ubuntu-18.04-Launch)
