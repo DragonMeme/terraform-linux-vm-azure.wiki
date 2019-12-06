@@ -4,6 +4,6 @@
 
 ## How to run:
 
-* [Windows](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Local-State-Windows)
+* [Windows](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Windows-10-Launch)
 
 * [Ubuntu 18.04](https://github.com/DragonMeme/terraform-linux-vm-azure/wiki/Local-State-Ubuntu-18.04)
