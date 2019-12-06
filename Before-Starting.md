@@ -27,6 +27,8 @@ Example:
   adminUser = "ubuntu"
   # If changing username, must add password that contains uppercase and lowercase letters and numbers and 6-72 characters long.
   adminPassword = "Port4b1e"
+  # Recommended if the domain name is taken.
+  nameDNS = "linuxisawesome2019"
 ```
 
 Note that if you are using remote state, you will have to have the backend be named according to the name of the storage group for that particular resource group.
