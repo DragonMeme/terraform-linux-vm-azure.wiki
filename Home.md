@@ -19,6 +19,8 @@ The components above are already set in `main.tf` along with the implementation 
 
 `variables.tf` contains default values for most inputs if not assigned any value in a `.auto.tfvars` file.
 
+`share-state.tf` contains the backend and can be removed if needed.
+
 ## Requirements
 * Azure CLI
 * Microsoft Azure Account with the following:
