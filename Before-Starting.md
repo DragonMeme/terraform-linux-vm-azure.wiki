@@ -1,10 +1,10 @@
 ## Requirements
-* Azure CLI
-* Microsoft Azure Account with the following:
+* [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest)
+* [Microsoft Azure Account](https://azure.microsoft.com/en-us/services/devops/) with the following:
     * Subscription ID
     * Tenant ID
 * [Terraform](https://www.terraform.io/downloads.html)
-* git
+* [git](https://git-scm.com/)
 
 ## Start
 
