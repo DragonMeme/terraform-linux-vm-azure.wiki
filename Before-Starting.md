@@ -35,7 +35,8 @@ Example:
   hostName = "myVM"
   # If adding username, username can only contain letters.
   adminUser = "ubuntu"
-  # If changing username, must add password that contains uppercase and lowercase letters and numbers and 6-72 characters long.
+  # If changing username, must add password that contains uppercase 
+  # and lowercase letters and numbers and 6-72 characters long.
   adminPassword = "Port4b1e"
   # Recommended if the domain name is taken.
   nameDNS = "linuxisawesome2019"
