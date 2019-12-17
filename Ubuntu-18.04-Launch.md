@@ -23,8 +23,7 @@ OPTIONAL: Use `terraform output Password` if you have forgotten the password or 
   a.) Type in the following commands:
   ```bash
   # Copy and paste each command line by line
-  sudo apt-get update
-  sudo apt-get upgrade
+  sudo apt-get update && sudo apt-get upgrade -y
 
   # Installs support for RDP so that desktop can be used.
   sudo apt-get -y install xrdp
