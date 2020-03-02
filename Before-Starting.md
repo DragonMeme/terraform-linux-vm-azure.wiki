@@ -8,9 +8,13 @@
 
 ## Start
 
-Clone this repository using the command:
+Clone this repository using the command (for local-state)
 ```
-git clone https://github.com/DragonMeme/terraform-linux-vm-azure.git
+git clone -b local-state https://github.com/DragonMeme/terraform-linux-vm-azure.git
+```
+or (for remote-state)
+```
+git clone -b remote-state https://github.com/DragonMeme/terraform-linux-vm-azure.git
 ```
 
 Login to azure using `az login`.
